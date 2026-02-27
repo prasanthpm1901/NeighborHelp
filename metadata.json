@@ -1,0 +1,5 @@
+{
+  "name": "NeighborHelp",
+  "description": "A community-based platform for neighbors to request help, offer services, and exchange skills locally.",
+  "requestFramePermissions": ["geolocation"]
+}
